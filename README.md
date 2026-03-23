@@ -1,0 +1,1 @@
+# qutqaruvchi-oyini
